@@ -1,6 +1,6 @@
 // ⚠️ O site é estático: `ativa` só vale depois de publicar.
 export const CAMPANHA = {
-  ativa: true,
+  ativa: false,
   nome: 'Black November',
   caminho: '/black-november/',
   parametroFormulario: 'black-november',
